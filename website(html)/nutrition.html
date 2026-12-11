@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipe Explorer - Nutrition API</title>
+  <link rel="stylesheet" href="styeling.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <a href="index.html" class="logo-link">
+        <img src="Assets/PSUT.png" alt="Recipe Explorer Logo" width="100" height="100">
+        <span>Recipe Explorer</span>
+      </a>
+    </div>
+
+    <nav class="main-nav" aria-label="Main Navigation">
+      <a href="index.html">Home</a>
+      <a href="recipes.html">Recipes</a>
+      <a href="recipe-details.html">Recipe Details</a>
+      <a href="nutrition.html">Nutrition API</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="page-intro">
+      <h1>Live API Recipes & Nutrition</h1>
+      <p>
+        This page fetches dynamic meal data from a public recipe API using JavaScript
+        and shows ingredients alongside estimated calories per item.
+      </p>
+      <button type="button" id="refreshMealsBtn" class="btn">Refresh API Data</button>
+    </section>
+
+    <section class="api-section">
+      <h2>Fetched Meals</h2>
+      <div id="apiMealsList" class="grid-cards"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Recipe Explorer. All rights reserved.</p>
+    <p>Contact: <a href="mailto:hello@recipeexplorer.example">hello@recipeexplorer.example</a></p>
+    <p>
+      Business Social Page:
+      <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+    </p>
+  </footer>
+
+  <script src="../js/jsnutrition-page.js"></script>
+</body>
+</html>

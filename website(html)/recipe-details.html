@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipe Explorer - Recipe Details</title>
+  <link rel="stylesheet" href="styeling.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <a href="index.html" class="logo-link">
+        <img src="Assets/PSUT.png" alt="Recipe Explorer Logo" width="100" height="100">
+        <span>Recipe Explorer</span>
+      </a>
+    </div>
+
+    <nav class="main-nav" aria-label="Main Navigation">
+      <a href="index.html">Home</a>
+      <a href="recipes.html">Recipes</a>
+      <a href="recipe-details.html">Recipe Details</a>
+      <a href="nutrition.html">Nutrition API</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="recipe-header">
+      <h1 id="recipeTitle">Grilled Chicken & Rice Bowl</h1>
+      <p><strong>Category:</strong> <span id="recipeCategory">Chicken</span> | <strong>Cuisine:</strong> <span id="recipeCuisine">Mediterranean Bowl</span></p>
+      <p id="recipeDescription">Lean chicken breast with brown rice and steamed broccoli.</p>
+    </section>
+
+    <!-- Image Gallery (2-4 images) -->
+    <section class="gallery-section">
+      <h2>Dish Gallery</h2>
+      <div class="grid-cards">
+        <img src="Assets/ricetop.jpg" alt="Grilled chicken and rice bowl top view ">
+        <img src="Assets/chickenriceside.jpg" alt="Grilled chicken and rice bowl side view">
+        <img src="Assets/ingredients.jpg" alt="Prepared chicken ingredients">
+      </div>
+    </section>
+
+    <!-- Recipe Info -->
+    <section class="info-section">
+      <h2>Recipe Information</h2>
+      <ul>
+        <li><strong>Prep Time:</strong> <span id="prepTimeText">20 minutes</span></li>
+        <li><strong>Cook Time:</strong> <span id="cookTimeText">15 minutes</span></li>
+        <li><strong>Default Servings:</strong> <span id="defaultServingsText">1</span></li>
+      </ul>
+    </section>
+
+    <!-- Serving Adjustment (1 to 5) -->
+    <section class="servings-section">
+      <h2>Adjust Servings</h2>
+      <div class="form-group">
+        <label for="servingsSelect">Number of Servings (1 - 5):</label>
+        <select id="servingsSelect">
+          <option value="1" selected>1 Serving</option>
+          <option value="2">2 Servings</option>
+          <option value="3">3 Servings</option>
+          <option value="4">4 Servings</option>
+          <option value="5">5 Servings</option>
+        </select>
+      </div>
+    </section>
+
+    <!-- Ingredients with Checkboxes -->
+    <section class="ingredients-section">
+      <h2>Ingredients</h2>
+      <ul id="ingredientsList"></ul>
+    </section>
+
+    <!-- Step-by-Step Instructions -->
+    <section class="steps-section">
+      <h2>Cooking Instructions</h2>
+      <ol id="stepsList">
+        <li>Season chicken breast with salt, pepper, lemon juice, and garlic.</li>
+        <li>Cook chicken in a pan or grill for about 6–7 minutes per side until cooked through.</li>
+        <li>Serve over warm brown rice with steamed broccoli florets.</li>
+      </ol>
+    </section>
+
+    <!-- Nutrition Information -->
+    <section class="nutrition-section">
+      <h2>Nutrition Information</h2>
+ <ul id="nutritionList">
+  <li><strong>Total Calories:</strong> <span id="totalCalories">520</span> kcal</li>
+  <li><strong>Calories per Serving:</strong> <span id="perServingCalories">520</span> kcal</li>
+  <li><strong>Protein:</strong> <span id="proteinVal">45</span> g</li>
+  <li><strong>Carbohydrates:</strong> <span id="carbsVal">48</span> g</li>
+  <li><strong>Fat:</strong> <span id="fatVal">14</span> g</li>
+  <li><strong>Fiber:</strong> <span id="fiberVal">6</span> g</li>
+  <li><strong>Sugar:</strong> <span id="sugarVal">3</span> g</li>
+</ul>
+      <button type="button" id="calcNutritionBtn" class="btn">Calculate Nutrition</button>
+      <p id="apiNutritionResult"></p>
+    </section>
+
+    <!-- Interactive Action Buttons -->
+    <section class="actions-section">
+      <button type="button" id="favDetailBtn" class="btn btn-secondary">Add to Favorites</button>
+      <a href="recipes.html" class="btn">Back to Recipes</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Recipe Explorer. All rights reserved.</p>
+    <p>Contact: <a href="mailto:hello@recipeexplorer.example">hello@recipeexplorer.example</a></p>
+    <p>
+      Business Social Page:
+      <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+    </p>
+  </footer>
+
+  <script src="../js/jsdetails-page.js"></script>
+</body>
+</html>

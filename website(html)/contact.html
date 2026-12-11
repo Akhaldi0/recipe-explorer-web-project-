@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipe Explorer - Contact</title>
+  <link rel="stylesheet" href="styeling.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <a href="index.html" class="logo-link">
+        <img src="Assets/PSUT.png" alt="Recipe Explorer Logo" width="100" height="100">
+        <span>Recipe Explorer</span>
+      </a>
+    </div>
+
+    <nav class="main-nav" aria-label="Main Navigation">
+      <a href="index.html">Home</a>
+      <a href="recipes.html">Recipes</a>
+      <a href="recipe-details.html">Recipe Details</a>
+      <a href="nutrition.html">Nutrition API</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="page-intro">
+      <h1>Contact Us</h1>
+      <p>Meet the team, send us a message using the form below, and see our location.</p>
+    </section>
+
+    <!-- Team Information -->
+  <!-- Team Information -->
+    <section class="team-section">
+      <h2>Team Members</h2>
+      <div id="teamGrid" class="grid-cards">
+        <article class="card">
+          <h3>Member 1 Name:Abdulrahman Elkhaldi</h3>
+          <p><strong>ID:</strong> 20241101</p>
+          <p><strong>Role:</strong> HTML & CSS Layout</p>
+          <p><strong>Email:</strong> <a href="mailto:abd20241101@std.psut.edu.jo">abd20241101@std.psut.edu.jo</a></p>
+        </article>
+
+        <article class="card">
+          <h3>Member 2 Name:Hashem Khalil</h3>
+          <p><strong>ID:</strong> 20250954</p>
+          <p><strong>Role:</strong> JavaScript & API</p>
+          <p><strong>Email:</strong> <a href="mailto:HAS20250954@std.psut.edu.jo">HAS20250954@std.psut.edu.jo</a></p>
+        </article>
+
+        <article class="card">
+          <h3>Member 3 Name:Mohammed Jaber</h3>
+          <p><strong>ID:</strong> 20240997</p>
+          <p><strong>Role:</strong> Content & Testing</p>
+          <p><strong>Email:</strong> <a href="mailto:moh20240997@std.psut.edu.jo">moh20240997@std.psut.edu.jo</a></p>
+        </article>
+      </div>
+      <div style="margin-top: 14px;">
+        <button type="button" id="loadApiMemberBtn" class="btn">Add Member from API</button>
+      </div>
+    </section>
+
+    <!-- Contact Form with 7 Different Controls -->
+    <section class="form-section">
+      <h2>Contact Form</h2>
+      <form id="contactForm" action="#" method="post" novalidate>
+        <fieldset>
+          <legend>Send Us a Message</legend>
+
+          <div class="form-group">
+            <label for="fullName">Full Name:</label>
+            <input type="text" id="fullName" name="fullName" pattern="[A-Za-z ]{2,40}" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Subject:</label>
+            <select id="subject" name="subject" required>
+              <option value="">-- Select a subject --</option>
+              <option value="Recipe Idea">Recipe Idea</option>
+              <option value="Meal Plan">Meal Plan Question</option>
+              <option value="Nutrition">Nutrition Info</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <span>Gender:</span>
+            <input type="radio" id="genderMale" name="gender" value="Male" required>
+            <label for="genderMale">Male</label>
+
+            <input type="radio" id="genderFemale" name="gender" value="Female">
+            <label for="genderFemale">Female</label>
+          </div>
+
+          <div class="form-group">
+            <label for="weight">Weight (kg):</label>
+            <input type="number" id="weight" name="weight" min="30" max="250" step="0.5" required>
+          </div>
+
+          <div class="form-group">
+            <label for="height">Height (cm):</label>
+            <input type="number" id="height" name="height" min="100" max="240" step="1" required>
+          </div>
+
+          <div class="form-group">
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob" required>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="4" cols="35" required></textarea>
+          </div>
+
+          <button type="submit" id="submitContactBtn" class="btn">Send Message</button>
+          <button type="reset" id="resetContactBtn" class="btn btn-secondary">Reset</button>
+        </fieldset>
+      </form>
+      <p id="contactMessageBox"></p>
+    </section>
+
+    <!-- Geolocation Map -->
+    <section class="location-section">
+      <h2>How to Reach Us?</h2>
+      <p>Al Jubeiha, Amman, Jordan</p>
+      <iframe
+        title="Map showing Al Jubeiha, Amman, Jordan"
+        src="https://www.openstreetmap.org/export/embed.html?bbox=35.855%2C32.005%2C35.885%2C32.030&layer=mapnik&marker=32.018%2C35.870"
+        width="100%"
+        height="260"
+        style="border: 1px solid #ccc;">
+      </iframe>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Recipe Explorer. All rights reserved.</p>
+    <p>Contact: <a href="mailto:hello@recipeexplorer.example">hello@recipeexplorer.example</a></p>
+    <p>
+      Business Social Page:
+      <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+    </p>
+  </footer>
+
+  <script src="../js/jscontact-page.js"></script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipe Explorer - Home</title>
+  <link rel="stylesheet" href="styeling.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <a href="index.html" class="logo-link">
+        <img src="Assets/PSUT.png" alt="Recipe Explorer Logo" width="100" height="100">
+        <span>Recipe Explorer</span>
+      </a>
+    </div>
+
+    <nav class="main-nav" aria-label="Main Navigation">
+      <a href="index.html">Home</a>
+      <a href="recipes.html">Recipes</a>
+      <a href="recipe-details.html">Recipe Details</a>
+      <a href="nutrition.html">Nutrition API</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <img src="Assets/healthy.jpg" alt="Healthy meals spread on a table">
+      <h1>Recipe Explorer & Smart Meal Planner</h1>
+      <p>
+        Discover simple, tasty meals across different categories and check calories before you cook.
+        Filter dishes by your needs and pick a meal idea whenever you are short on time.
+      </p>
+      <div>
+        <a href="recipes.html" class="btn">Explore Recipes</a>
+        <button type="button" id="whatToEatBtn" class="btn btn-secondary">What Should I Eat Today?</button>
+      </div>
+      <div id="randomMealBox" class="card" style="display: none;"></div>
+    </section>
+
+    <!-- Featured Categories (4 categories) -->
+    <section class="categories-section">
+      <h2>Featured Categories</h2>
+      <div class="grid-cards">
+        <article class="card">
+          <img src="Assets/Chick.jpg" alt="Grilled chicken meal">
+          <h3>Chicken</h3>
+          <p>High-protein chicken bowls and quick everyday skillet meals.</p>
+        </article>
+
+        <article class="card">
+          <img src="Assets/vege.jpg" alt="Fresh vegetarian bowl">
+          <h3>Vegetarian</h3>
+          <p>Wholesome plant-based bowls, salads, and grain dishes.</p>
+        </article>
+
+        <article class="card">
+          <img src="Assets/seafood.jpg" alt="Baked fish dish">
+          <h3>Seafood</h3>
+          <p>Light and flavorful fish and seafood recipes for busy days.</p>
+        </article>
+
+        <article class="card">
+          <img src="Assets/dessert.jpg" alt="Berry yogurt dessert">
+          <h3>Dessert</h3>
+          <p>Simple sweet treats and parfaits without complicated steps.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Featured Recipes (3 cards) -->
+    <section class="featured-section">
+      <h2>Featured Recipes</h2>
+      <div class="grid-cards">
+        <article class="card">
+          <img src="Assets/chick_rice_bowl.jpg" alt="Grilled Chicken and Rice Bowl">
+          <h3>Grilled Chicken & Rice Bowl</h3>
+          <p>Lean chicken breast with brown rice and steamed broccoli.</p>
+          <a href="recipe-details.html?id=1" class="btn">View Recipe</a>
+        </article>
+
+        <article class="card">
+          <img src="Assets/chickpeasalad.jpg" alt="Chickpea and Cucumber Salad">
+          <h3>Chickpea & Cucumber Salad</h3>
+          <p>Fresh salad with chickpeas, cucumber, and light lemon dressing.</p>
+          <a href="recipe-details.html?id=2" class="btn">View Recipe</a>
+        </article>
+
+        <article class="card">
+          <img src="Assets/dessert.jpg" alt="Greek Yogurt Berry Parfait">
+          <h3>Greek Yogurt Berry Parfait</h3>
+          <p>Creamy yogurt layered with berries and oats in minutes.</p>
+          <a href="recipe-details.html?id=4" class="btn">View Recipe</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Recipe of the Day with Video -->
+    <section class="recipe-of-day">
+      <h2>Recipe of the Day: Grilled Chicken & Rice Bowl</h2>
+      <p>Watch how the dish comes together once it's done cooking!"</p>
+      <video src="Assets/grilled-chick-vid.mp4" width="480" height="270" controls muted loop>
+        Your browser does not support the video tag.
+      </video>
+      <p>
+        <a href="recipe-details.html?id=1" class="btn">See Full Recipe & Nutrition</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Recipe Explorer. All rights reserved.</p>
+    <p>Contact: <a href="mailto:hello@recipeexplorer.example">hello@recipeexplorer.example</a></p>
+    <p>
+      Business Social Page:
+      <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+    </p>
+  </footer>
+
+  <script src="../js/jshome.js"></script>
+</body>
+</html>
